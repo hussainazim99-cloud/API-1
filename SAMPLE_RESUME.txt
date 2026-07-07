@@ -1,0 +1,157 @@
+================================================================================
+                            SAMPLE RESUME FOR TESTING
+                   (Use this file to test email attachments)
+================================================================================
+
+JOHN DEVELOPER
+Email: john.developer@email.com | Phone: (555) 123-4567 | LinkedIn: linkedin.com/in/johndeveloper
+GitHub: github.com/johndeveloper | Location: San Francisco, CA
+
+================================================================================
+PROFESSIONAL SUMMARY
+================================================================================
+
+Senior Java Developer with 5+ years of experience building scalable enterprise 
+applications. Expertise in Spring Boot, microservices, and cloud technologies. 
+Proven track record of delivering high-quality solutions and mentoring junior 
+developers. Seeking contract or full-time positions to contribute technical 
+expertise and drive innovation.
+
+================================================================================
+CORE COMPETENCIES
+================================================================================
+
+Programming Languages:    Java, Python, JavaScript, SQL, Kotlin
+Frameworks & Libraries:   Spring Boot, Spring Cloud, Hibernate, JUnit, Mockito
+Databases:               PostgreSQL, MySQL, MongoDB, Redis, Cassandra
+Cloud Platforms:         AWS (EC2, S3, Lambda), Azure, Google Cloud
+Developer Tools:         Git, Maven, Gradle, Docker, Kubernetes, Jenkins
+API Development:         REST APIs, GraphQL, SOAP, OAuth 2.0, JWT
+Architecture:            Microservices, SOA, SOLID Principles, Design Patterns
+Agile Methodologies:     Scrum, Kanban, Sprint Planning, Code Reviews
+
+================================================================================
+PROFESSIONAL EXPERIENCE
+================================================================================
+
+SENIOR JAVA DEVELOPER | Tech Innovation Corp | San Francisco, CA
+January 2021 - Present
+
+• Designed and developed microservices architecture supporting 10+ applications
+  serving 100,000+ concurrent users
+• Implemented RESTful APIs using Spring Boot, achieving 99.9% uptime
+• Optimized database queries reducing average response time by 45%
+• Mentored 3 junior developers, conducted technical code reviews
+• Led migration from monolithic to microservices architecture
+• Implemented CI/CD pipeline using Jenkins and Docker
+
+JAVA DEVELOPER | Digital Solutions LLC | San Jose, CA
+August 2018 - December 2020
+
+• Developed full-stack Java applications using Spring framework and Angular
+• Built and maintained REST APIs serving 50,000+ daily active users
+• Implemented unit and integration tests achieving 85% code coverage
+• Collaborated with cross-functional teams in Agile environment
+• Optimized application performance reducing load time by 30%
+• Implemented security features including OAuth 2.0 authentication
+
+JUNIOR JAVA DEVELOPER | StartUp Systems Inc | Palo Alto, CA
+June 2017 - July 2018
+
+• Developed Java backend services for e-commerce platform
+• Created database schemas and optimized SQL queries
+• Participated in daily stand-ups and sprint planning
+• Implemented logging and monitoring solutions using ELK stack
+• Fixed bugs and performed code maintenance on legacy systems
+
+================================================================================
+EDUCATION
+================================================================================
+
+BACHELOR OF SCIENCE IN COMPUTER SCIENCE
+University of California, Berkeley | Graduated: May 2017
+GPA: 3.8/4.0 | Dean's List
+
+Relevant Coursework:
+• Software Engineering
+• Data Structures & Algorithms
+• Database Systems
+• Object-Oriented Programming
+• Distributed Systems
+
+================================================================================
+TECHNICAL PROJECTS
+================================================================================
+
+E-COMMERCE PLATFORM (Spring Boot + Microservices)
+• Developed scalable online marketplace supporting multiple merchants
+• Implemented order processing, payment integration, inventory management
+• Technologies: Spring Boot, Kubernetes, PostgreSQL, Redis, AWS
+• Result: Handles 10,000+ transactions daily with 99.9% uptime
+
+JOB SEARCH AUTOMATION (Full Stack Application)
+• Created web application for automated job searching and email sending
+• Features: LinkedIn integration, Gmail automation, resume handling
+• Technologies: Java, Spring Boot, React, REST APIs, OAuth 2.0
+• Result: Saved recruiters 20 hours/month in application management
+
+FINANCIAL REPORTING SYSTEM (Legacy System Modernization)
+• Migrated legacy COBOL system to modern Java/Spring architecture
+• Implemented data migration scripts and validation logic
+• Technologies: Spring Boot, Oracle Database, Docker, Kubernetes
+• Result: Reduced maintenance costs by 40% and improved performance
+
+================================================================================
+CERTIFICATIONS & CREDENTIALS
+================================================================================
+
+✓ AWS Certified Solutions Architect - Associate (2022)
+✓ Oracle Certified Associate Java Programmer (OCAJP) (2019)
+✓ Spring Certified Developer (Pivotal) (2020)
+✓ Kubernetes Certified Application Developer (CKAD) (2021)
+✓ Scrum Master Certified (SMC) (2018)
+
+================================================================================
+PUBLICATIONS & SPEAKING
+================================================================================
+
+• "Microservices Architecture Best Practices" - Tech Conference 2023
+• "Optimizing Java Applications for Cloud" - JavaOne 2022
+• Contributing Author: "Modern Java Development" - O'Reilly Media (2021)
+• Blog: Medium (@johndeveloper) - 5,000+ followers
+
+================================================================================
+LANGUAGES
+================================================================================
+
+English:  Fluent (Native)
+Spanish:  Intermediate
+Mandarin: Beginner
+
+================================================================================
+ADDITIONAL INFORMATION
+================================================================================
+
+• Open to contract work and full-time opportunities
+• Available to start: Immediately
+• Willing to relocate or work remotely
+• Compensation expectations: Based on experience and project scope
+• References available upon request
+
+================================================================================
+LINKS & PORTFOLIO
+================================================================================
+
+GitHub:         github.com/johndeveloper
+LinkedIn:       linkedin.com/in/johndeveloper
+Portfolio:      johndeveloper.dev
+Medium Blog:    medium.com/@johndeveloper
+
+================================================================================
+
+NOTE: This is a sample resume for testing the application's file upload
+functionality. Replace with your actual resume when applying to real positions.
+
+Last Updated: July 2026
+
+================================================================================

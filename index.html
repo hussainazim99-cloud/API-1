@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LinkedIn Job Scraper & Gmail Automation</title>
+    <link rel="stylesheet" href="sty.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔍 LinkedIn Job Scraper & Gmail Automation</h1>
+            <p>Automated Job Application System</p>
+        </header>
+
+        <div class="main-content">
+            <!-- Step 1: LinkedIn Login -->
+            <section class="step-section" id="step1">
+                <div class="step-header">
+                    <h2>STEP 1: LinkedIn Authentication</h2>
+                    <span class="step-number">1</span>
+                </div>
+                <div class="step-content">
+                    <p>Enter your LinkedIn credentials to login automatically</p>
+                    <form id="linkedinForm">
+                        <input type="email" id="linkedinEmail" placeholder="Enter LinkedIn Email" required>
+                        <input type="password" id="linkedinPassword" placeholder="Enter LinkedIn Password" required>
+                        <button type="submit" class="btn btn-primary">Login to LinkedIn</button>
+                    </form>
+                    <div id="linkedinStatus" class="status-message"></div>
+                </div>
+            </section>
+
+            <!-- Step 2: Job Search -->
+            <section class="step-section" id="step2">
+                <div class="step-header">
+                    <h2>STEP 2: Search for Jobs (Last 24 Hours)</h2>
+                    <span class="step-number">2</span>
+                </div>
+                <div class="step-content">
+                    <p>Search for jobs posted in the last 24 hours with specific keywords</p>
+                    <form id="jobSearchForm">
+                        <div class="form-group">
+                            <label>Keyword 1:</label>
+                            <input type="text" id="keyword1" placeholder="e.g., JAVA DEVELOPER" value="JAVA DEVELOPER" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Keyword 2:</label>
+                            <input type="text" id="keyword2" placeholder="e.g., CONTRACT" value="CONTRACT" required>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Search Jobs</button>
+                    </form>
+                    <div id="jobSearchStatus" class="status-message"></div>
+                    
+                    <!-- Results Table -->
+                    <div id="jobResults" class="results-container" style="display:none;">
+                        <h3>Found Jobs</h3>
+                        <table class="results-table">
+                            <thead>
+                                <tr>
+                                    <th>Job Title</th>
+                                    <th>Company</th>
+                                    <th>Posted Time</th>
+                                    <th>Recruiter Email</th>
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+                            <tbody id="jobTableBody">
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Step 3: Gmail Login -->
+            <section class="step-section" id="step3">
+                <div class="step-header">
+                    <h2>STEP 3: Gmail Authentication</h2>
+                    <span class="step-number">3</span>
+                </div>
+                <div class="step-content">
+                    <p>Connect your Gmail account to send automated emails</p>
+                    <form id="gmailForm">
+                        <input type="email" id="gmailEmail" placeholder="Enter Gmail Email" required>
+                        <input type="password" id="gmailPassword" placeholder="Enter Gmail Password (or App Password)" required>
+                        <button type="submit" class="btn btn-primary">Connect Gmail</button>
+                    </form>
+                    <div id="gmailStatus" class="status-message"></div>
+                    <p class="note">⚠️ Note: Use App Password if 2FA is enabled</p>
+                </div>
+            </section>
+
+            <!-- Step 4: Compose & Send Email -->
+            <section class="step-section" id="step4">
+                <div class="step-header">
+                    <h2>STEP 4: Compose & Send Email</h2>
+                    <span class="step-number">4</span>
+                </div>
+                <div class="step-content">
+                    <form id="emailForm">
+                        <div class="form-group">
+                            <label>Recipient Email:</label>
+                            <input type="email" id="recipientEmail" placeholder="Recruiter Email" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Subject:</label>
+                            <input type="text" id="emailSubject" placeholder="Job Application for [Position]" value="Application for Java Developer Position" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Email Body:</label>
+                            <textarea id="emailBody" placeholder="Dear Hiring Manager,&#10;&#10;I am interested in the [Position] role..." rows="6" required></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label>Attach Resume:</label>
+                            <input type="file" id="resumeFile" accept=".pdf,.doc,.docx" required>
+                        </div>
+                        <button type="submit" class="btn btn-success">Send Email with Resume</button>
+                    </form>
+                    <div id="emailStatus" class="status-message"></div>
+                </div>
+            </section>
+
+            <!-- Batch Processing -->
+            <section class="step-section" id="stepBatch">
+                <div class="step-header">
+                    <h2>🚀 Batch Automation (Optional)</h2>
+                    <span class="step-number">⚡</span>
+                </div>
+                <div class="step-content">
+                    <p>Automatically send emails to all found job postings</p>
+                    <form id="batchForm">
+                        <div class="form-group">
+                            <label>Select Resume Template:</label>
+                            <select id="resumeTemplate">
+                                <option value="template1">Professional Template</option>
+                                <option value="template2">Casual Template</option>
+                                <option value="template3">Custom Message</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn btn-warning">Send to All Jobs</button>
+                    </form>
+                    <div id="batchStatus" class="status-message"></div>
+                </div>
+            </section>
+        </div>
+
+        <!-- progress Tracker -->
+        <aside class="progress-panel">
+            <h3>Progress Tracker</h3>
+            <ul class="progress-list">
+                <li id="progress1" class="progress-item">✓ LinkedIn Login</li>
+                <li id="progress2" class="progress-item">○ Job Search</li>
+                <li id="progress3" class="progress-item">○ Gmail Login</li>
+                <li id="progress4" class="progress-item">○ Send Emails</li>
+            </ul>
+        </aside>
+    </div>
+
+    <script src="scrpt.js"></script>
+</body>
+</html>
+
